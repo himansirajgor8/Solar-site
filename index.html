@@ -1,0 +1,384 @@
+﻿<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>શ્રી બ્રહ્માણી સોલાર | Shri Brahmani Solar</title>
+  <meta name="description" content="સોલાર પેનલ, સબસિડી, લોન સુવિધા, ઘર-ખેતર-પેટ્રોલ પંપ માટે શ્રી બ્રહ્માણી સોલાર - WAAREE, ADANI, TATA સોલાર"/>
+  <style>
+    :root {
+      --blue-deep: #06336f;
+      --blue-mid: #0f5fb3;
+      --gold: #f0bf3f;
+      --gold-soft: #ffe39a;
+      --ink: #163253;
+      --card: rgba(255, 255, 255, 0.9);
+      --line: rgba(255, 255, 255, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Trebuchet MS", "Noto Sans Gujarati", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 15% 20%, #d7edff 0%, transparent 38%),
+        radial-gradient(circle at 85% 75%, #c2e4ff 0%, transparent 35%),
+        linear-gradient(180deg, #e8f6ff 0%, #f8fcff 55%, #ffffff 100%);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    header {
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(115deg, rgba(3, 32, 79, 0.88), rgba(7, 81, 156, 0.8) 55%, rgba(12, 108, 205, 0.78) 100%),
+        url("./solarlogo.jpg") center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 24px 16px 30px;
+      border-bottom: 6px solid var(--gold);
+      box-shadow: 0 10px 28px rgba(4, 32, 76, 0.45);
+    }
+
+    header::before,
+    header::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      opacity: 0.22;
+    }
+
+    header::before {
+      width: 320px;
+      height: 320px;
+      background: #79c7ff;
+      top: -130px;
+      left: -80px;
+    }
+
+    header::after {
+      width: 300px;
+      height: 300px;
+      background: #ffe28b;
+      bottom: -160px;
+      right: -70px;
+    }
+
+    .mantra {
+      position: relative;
+      z-index: 1;
+      margin: 6px 0 10px;
+      color: #ffd86a;
+      font-size: clamp(1.22rem, 2.2vw, 1.6rem);
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      line-height: 1.45;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    }
+
+    .logo-area {
+      position: relative;
+      z-index: 1;
+      margin: 8px 0 6px;
+      font-size: clamp(2rem, 3.8vw, 3rem);
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      text-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+    }
+
+    .owner-name {
+      position: relative;
+      z-index: 1;
+      margin: 0 0 16px;
+      font-size: clamp(1rem, 2.2vw, 1.35rem);
+      color: #d9eeff;
+      font-weight: 700;
+    }
+
+    .devi-gallery {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin: 6px auto 0;
+    }
+
+    .devi-img-placeholder {
+      padding: 7px;
+      border-radius: 18px;
+      background: linear-gradient(155deg, #fff4b6 0%, #e3ac2f 45%, #fff2bd 100%);
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.3), inset 0 0 0 2px rgba(255, 247, 198, 0.7);
+      transition: transform 0.25s ease;
+    }
+
+    .devi-img-placeholder:hover { transform: translateY(-4px); }
+
+    .devi-image {
+      display: block;
+      width: min(205px, 30vw);
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 3px solid rgba(255, 255, 255, 0.95);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.35);
+    }
+
+    .highlight-wrap { text-align: center; margin: 28px 0 16px; }
+
+    .highlight {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #ffe94a, #ffd000);
+      color: #8c1200;
+      font-weight: 900;
+      font-size: clamp(1rem, 2.1vw, 1.35rem);
+      box-shadow: 0 8px 18px rgba(212, 152, 0, 0.35);
+      animation: pulse 2.4s ease-in-out infinite;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(190, 220, 245, 0.8);
+      border-radius: 18px;
+      box-shadow: 0 10px 22px rgba(9, 62, 118, 0.12);
+      backdrop-filter: blur(3px);
+    }
+
+    .brands {
+      padding: 18px;
+      margin: 20px 0;
+      text-align: center;
+    }
+
+    .brands-title {
+      margin: 0 0 14px;
+      font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+      color: #0c3f77;
+      font-weight: 800;
+    }
+
+    .brand-logos {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(130px, 1fr));
+      gap: 12px;
+    }
+
+    .brand-card {
+      background: linear-gradient(180deg, #fafdff, #edf5fc);
+      border: 1px solid #c6dbef;
+      border-radius: 14px;
+      padding: 12px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .brand-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(10, 77, 148, 0.2);
+    }
+
+    .brand-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.95rem;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+
+    .brand-icon.waaree { background: linear-gradient(135deg, #ff4d4f, #c41218); }
+    .brand-icon.adani { background: linear-gradient(135deg, #2d7be0, #0e4fa9); }
+    .brand-icon.tata { background: linear-gradient(135deg, #0d5a95, #062f63); }
+
+    .brand-name {
+      font-weight: 800;
+      color: #0a427c;
+      font-size: 0.98rem;
+    }
+
+    .features {
+      margin: 18px 0 24px;
+      padding: 20px;
+    }
+
+    .features ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: clamp(1rem, 2vw, 1.22rem);
+      line-height: 1.8;
+    }
+
+    .features li {
+      padding-left: 34px;
+      position: relative;
+      margin-bottom: 4px;
+    }
+
+    .features li::before {
+      content: "✓";
+      position: absolute;
+      left: 8px;
+      color: #0b7f3f;
+      font-weight: 900;
+    }
+
+    .contact {
+      margin: 24px 0;
+      text-align: center;
+      padding: 24px 16px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #ff7a00, #ff4e00);
+      color: #fff;
+      box-shadow: 0 14px 24px rgba(188, 66, 0, 0.35);
+      border: 1px solid rgba(255, 200, 160, 0.7);
+    }
+
+    .contact-title {
+      font-size: clamp(1.25rem, 3.2vw, 1.7rem);
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
+
+    .contact strong {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      letter-spacing: 0.4px;
+    }
+
+    .whatsapp-btn {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 13px 30px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: clamp(1rem, 2.2vw, 1.25rem);
+      font-weight: 800;
+      color: #06381d;
+      background: linear-gradient(135deg, #8dffb1, #31dd74);
+      box-shadow: 0 8px 18px rgba(21, 107, 53, 0.45);
+      border: 1px solid rgba(222, 255, 233, 0.9);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .whatsapp-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 22px rgba(21, 107, 53, 0.5);
+    }
+
+    .location {
+      margin-top: 8px;
+      padding: 18px 14px;
+      text-align: center;
+      color: #fff;
+      background: linear-gradient(120deg, #034e8f, #0d72ca);
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      font-weight: 600;
+    }
+
+    .footer {
+      background: #082a58;
+      color: #d6eaff;
+      text-align: center;
+      padding: 14px;
+      font-size: 1rem;
+      font-weight: 600;
+      border-top: 1px solid #285d9d;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+
+    @media (max-width: 760px) {
+      .devi-image { width: min(160px, 42vw); }
+      .brand-logos { grid-template-columns: 1fr; }
+      .features { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="mantra">શ્રી કુળદેવી નમઃ ॥ શ્રી સતીમાતાએ નમઃ ॥ શ્રી ગોગા મહારાજ નમઃ ॥</div>
+    <div class="logo-area">શ્રી બ્રહ્માણી સોલાર</div>
+    <div class="owner-name">ભાવેશ રાજગોર</div>
+
+    <div class="devi-gallery">
+      <div class="devi-img-placeholder">
+        <img src="./logo.jpg" alt="શ્રી બ્રહ્માણી માતાજી" class="devi-image" />
+      </div>
+      <div class="devi-img-placeholder">
+        <img src="./logo2.jpg" alt="શ્રી બ્રહ્માણી મંદિર" class="devi-image" />
+      </div>
+      <div class="devi-img-placeholder">
+        <img src="./logo3.jpg" alt="દેવી માતાજી ચિત્ર" class="devi-image" />
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="highlight-wrap">
+      <div class="highlight">₹78,000/- સુધી સરકારી સબસિડી લાભ </div>
+    </div>
+
+    <div class="brands card">
+      <p class="brands-title">WAAREE, ADANI, TATA કંપનીના પેનલ</p>
+      <div class="brand-logos">
+        <div class="brand-card">
+          <div class="brand-icon waaree">W</div>
+          <div class="brand-name">WAAREE</div>
+        </div>
+        <div class="brand-card">
+          <div class="brand-icon adani">A</div>
+          <div class="brand-name">ADANI</div>
+        </div>
+        <div class="brand-card">
+          <div class="brand-icon tata">T</div>
+          <div class="brand-name">TATA</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="features card">
+      <ul>
+        <li>લોન સુવિધા</li>
+        <li>સોલાર પેનલ સબસિડી સુવિધા</li>
+        <li>મકાન, દુકાન, પેટ્રોલ પંપ માટે</li>
+        <li>ખેતરમાં સોલાર પંપ લગાવવા માટે ભરોસાપાત્ર રસ્તો</li>
+      </ul>
+    </div>
+
+    <div class="contact">
+      <div class="contact-title">કોલ કરો / વોટ્સએપ કરો</div>
+      <strong>9904566609</strong>
+      <br />
+      <a href="https://wa.me/919904566609?text=નમસ્તે%2C%20સોલાર%20સિસ્ટમ%20વિશે%20માહિતી%20જોઈએ" class="whatsapp-btn">
+        વોટ્સએપ પર વાત કરો
+      </a>
+    </div>
+  </div>
+
+  <div class="location">સમી ચાર રસ્તા, સીટીલાઇટ કોમ્પ્લેક્સ, પહેલો માળ, ગુજરાત</div>
+  <div class="footer">શ્રી બ્રહ્માણી સોલાર © 2026 | સર્વ હક્ક રાખે છે | ભરોસાપાત્ર સોલાર સોલ્યુશન</div>
+</body>
+</html>
